@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: [https://lovable.dev/projects/47cbbfd6-d384-4be1-8218-f9f1a571cba3](https://construindo-futuros-digitais.lovable.app/)
+**URL**: https://construindo-futuros.netlify.app/
 
 🌍 Construindo o Amanhã
 
